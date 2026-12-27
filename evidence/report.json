@@ -1,0 +1,396 @@
+{
+  "matinee": {
+    "pin": {
+      "sha256": "15ce84773c04f3ad4e6af65530548fc4b98598f94dc67bdda602d5780af9cc5b",
+      "stateRoot": "sha256-4c07bbfcba85326266f8ab5d0c5cb148f119e548c23c774fe4ce6206c4cc2456"
+    },
+    "data": {
+      "titlelist": {
+        "Tide": [
+          "HFR"
+        ],
+        "Quarry": [
+          "HFR",
+          "IMM"
+        ],
+        "Kites": [
+          "HFR",
+          "LAS"
+        ],
+        "Orbit": [
+          "AUD"
+        ],
+        "Cinder": [
+          "FILM"
+        ],
+        "Fable": [
+          "CAP"
+        ]
+      },
+      "screenlist": {
+        "A": [
+          "HFR",
+          "IMM",
+          "LAS"
+        ],
+        "B": [
+          "HFR",
+          "IMM",
+          "LAS"
+        ],
+        "C": [
+          "AUD"
+        ],
+        "D": [
+          "AUD",
+          "FILM"
+        ],
+        "E": [
+          "FILM",
+          "CAP"
+        ],
+        "F": [
+          "CAP"
+        ]
+      },
+      "slotrule": {
+        "capacity": 1,
+        "mode": "all",
+        "slot": "20:00",
+        "unknown": "deny"
+      }
+    },
+    "result": {
+      "shows": [
+        "Tide",
+        "Quarry",
+        "Kites",
+        "Orbit",
+        "Cinder",
+        "Fable"
+      ],
+      "rooms": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "F"
+        ]
+      ],
+      "allocation": [
+        "B",
+        "A",
+        null,
+        "C",
+        "D",
+        "E"
+      ],
+      "count": 5,
+      "witness": {
+        "titles": [
+          "Tide",
+          "Quarry",
+          "Kites"
+        ],
+        "rooms": [
+          "A",
+          "B"
+        ],
+        "short": 1
+      },
+      "upper": 5
+    },
+    "records": [
+      {
+        "name": "titlelist",
+        "verification": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_5cc33328ed7a47b18b09c4f7",
+          "byteSha256": "15ce84773c04f3ad4e6af65530548fc4b98598f94dc67bdda602d5780af9cc5b",
+          "stateRoot": "sha256-4c07bbfcba85326266f8ab5d0c5cb148f119e548c23c774fe4ce6206c4cc2456",
+          "principal": "box:reader",
+          "redactedCaller": false,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-5726d9e5f7abdb45e507245ff48480e40b863d605f9304dbd9d9bc96e0112a9f",
+          "pack": {
+            "byteSha256": "15ce84773c04f3ad4e6af65530548fc4b98598f94dc67bdda602d5780af9cc5b",
+            "stateRoot": "sha256-4c07bbfcba85326266f8ab5d0c5cb148f119e548c23c774fe4ce6206c4cc2456"
+          }
+        }
+      },
+      {
+        "name": "screenlist",
+        "verification": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_2dd3e0e1b9ce466785033c46",
+          "byteSha256": "15ce84773c04f3ad4e6af65530548fc4b98598f94dc67bdda602d5780af9cc5b",
+          "stateRoot": "sha256-4c07bbfcba85326266f8ab5d0c5cb148f119e548c23c774fe4ce6206c4cc2456",
+          "principal": "box:reader",
+          "redactedCaller": false,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-1ef93fec8d8224cbf80ccdd443ee5736884c66d1970349757b63343e8d8e0617",
+          "pack": {
+            "byteSha256": "15ce84773c04f3ad4e6af65530548fc4b98598f94dc67bdda602d5780af9cc5b",
+            "stateRoot": "sha256-4c07bbfcba85326266f8ab5d0c5cb148f119e548c23c774fe4ce6206c4cc2456"
+          }
+        }
+      },
+      {
+        "name": "slotrule",
+        "verification": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_a553ea6ba34446b491c944a3",
+          "byteSha256": "15ce84773c04f3ad4e6af65530548fc4b98598f94dc67bdda602d5780af9cc5b",
+          "stateRoot": "sha256-4c07bbfcba85326266f8ab5d0c5cb148f119e548c23c774fe4ce6206c4cc2456",
+          "principal": "box:reader",
+          "redactedCaller": false,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-a4551829416843366f1d0a31bf602cc22718fa18af78bdfaec5f048cddf779d7",
+          "pack": {
+            "byteSha256": "15ce84773c04f3ad4e6af65530548fc4b98598f94dc67bdda602d5780af9cc5b",
+            "stateRoot": "sha256-4c07bbfcba85326266f8ab5d0c5cb148f119e548c23c774fe4ce6206c4cc2456"
+          }
+        }
+      }
+    ]
+  },
+  "evening": {
+    "pin": {
+      "sha256": "02c72f8a134a5087b9cd03b59544a041e8ef1968ef11a737f8015d3948a74926",
+      "stateRoot": "sha256-8ccb575cbfc415e544d01e7818f91886e0146b966212e4f818b781a862d2ff8b"
+    },
+    "data": {
+      "titlelist": {
+        "Tide": [
+          "HFR"
+        ],
+        "Quarry": [
+          "HFR",
+          "IMM"
+        ],
+        "Kites": [
+          "HFR",
+          "LAS"
+        ],
+        "Orbit": [
+          "AUD"
+        ],
+        "Cinder": [
+          "FILM"
+        ],
+        "Fable": [
+          "CAP"
+        ]
+      },
+      "screenlist": {
+        "A": [
+          "HFR",
+          "IMM",
+          "LAS"
+        ],
+        "B": [
+          "HFR",
+          "IMM",
+          "LAS"
+        ],
+        "C": [
+          "AUD",
+          "HFR"
+        ],
+        "D": [
+          "AUD",
+          "FILM"
+        ],
+        "E": [
+          "FILM",
+          "CAP"
+        ],
+        "F": [
+          "CAP"
+        ]
+      },
+      "slotrule": {
+        "capacity": 1,
+        "mode": "all",
+        "slot": "20:00",
+        "unknown": "deny"
+      }
+    },
+    "result": {
+      "shows": [
+        "Tide",
+        "Quarry",
+        "Kites",
+        "Orbit",
+        "Cinder",
+        "Fable"
+      ],
+      "rooms": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "edges": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "F"
+        ]
+      ],
+      "allocation": [
+        "C",
+        "B",
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "count": 6,
+      "witness": null,
+      "upper": 6
+    },
+    "records": [
+      {
+        "name": "titlelist",
+        "verification": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_91750807698d4026a6db3a3d",
+          "byteSha256": "02c72f8a134a5087b9cd03b59544a041e8ef1968ef11a737f8015d3948a74926",
+          "stateRoot": "sha256-8ccb575cbfc415e544d01e7818f91886e0146b966212e4f818b781a862d2ff8b",
+          "principal": "box:reader",
+          "redactedCaller": false,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-5a0ce945c203108fe852f1192eae30c944d65a0bddcf50f35a19c266fc70955b",
+          "pack": {
+            "byteSha256": "02c72f8a134a5087b9cd03b59544a041e8ef1968ef11a737f8015d3948a74926",
+            "stateRoot": "sha256-8ccb575cbfc415e544d01e7818f91886e0146b966212e4f818b781a862d2ff8b"
+          }
+        }
+      },
+      {
+        "name": "screenlist",
+        "verification": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_74352c7d035c4b52ad832d66",
+          "byteSha256": "02c72f8a134a5087b9cd03b59544a041e8ef1968ef11a737f8015d3948a74926",
+          "stateRoot": "sha256-8ccb575cbfc415e544d01e7818f91886e0146b966212e4f818b781a862d2ff8b",
+          "principal": "box:reader",
+          "redactedCaller": false,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-6c719c1e39d3686072c7ec45788e5f0f349fed1bae536e1558e70e1235934ea4",
+          "pack": {
+            "byteSha256": "02c72f8a134a5087b9cd03b59544a041e8ef1968ef11a737f8015d3948a74926",
+            "stateRoot": "sha256-8ccb575cbfc415e544d01e7818f91886e0146b966212e4f818b781a862d2ff8b"
+          }
+        }
+      },
+      {
+        "name": "slotrule",
+        "verification": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_69aca489f94a47969bd78d54",
+          "byteSha256": "02c72f8a134a5087b9cd03b59544a041e8ef1968ef11a737f8015d3948a74926",
+          "stateRoot": "sha256-8ccb575cbfc415e544d01e7818f91886e0146b966212e4f818b781a862d2ff8b",
+          "principal": "box:reader",
+          "redactedCaller": false,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-8a8f35717050ddb926d16396b4bac3da882ea642e4fd9daf929ed687ef93fc4c",
+          "pack": {
+            "byteSha256": "02c72f8a134a5087b9cd03b59544a041e8ef1968ef11a737f8015d3948a74926",
+            "stateRoot": "sha256-8ccb575cbfc415e544d01e7818f91886e0146b966212e4f818b781a862d2ff8b"
+          }
+        }
+      }
+    ]
+  },
+  "negativeControl": {
+    "description": "Matinee screen receipt against the evening image",
+    "exit": 1,
+    "output": "knolo: Receipt bundle pack byte digest mismatch."
+  }
+}
