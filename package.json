@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "description": "Replay a capacity conflict using pinned Knolo screening records",
   "scripts": {
-    "test": "node --test solver.test.mjs && node run.mjs",
+    "test": "node --test solver.test.mjs planner.test.mjs && node run.mjs",
     "rebuild": "node run.mjs --build && node render.mjs"
   },
   "dependencies": {
